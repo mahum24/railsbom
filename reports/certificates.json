@@ -1,0 +1,189 @@
+{
+  "generated": "2026-12-24T21:51:02",
+  "hosts_asked": 14,
+  "hosts_read": 13,
+  "unreadable": [
+    {
+      "host": "raib.gov.uk",
+      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'raib.gov.uk"
+    }
+  ],
+  "median_issued_days": 198.0,
+  "shortest_issued_days": 46.0,
+  "longest_issued_days": 199.0,
+  "at_or_under_ninety_days": 6,
+  "over_a_hundred_days": 7,
+  "issuers": [
+    [
+      "Amazon",
+      3
+    ],
+    [
+      "Let's Encrypt",
+      3
+    ],
+    [
+      "DigiCert Inc",
+      2
+    ],
+    [
+      "GlobalSign nv-sa",
+      2
+    ],
+    [
+      "Google Trust Services",
+      1
+    ],
+    [
+      "DigiCert",
+      1
+    ],
+    [
+      "Sectigo Limited",
+      1
+    ]
+  ],
+  "schedule": [
+    {
+      "effective": "2026-03-15",
+      "maximum_days": 200
+    },
+    {
+      "effective": "2027-03-15",
+      "maximum_days": 100
+    },
+    {
+      "effective": "2029-03-15",
+      "maximum_days": 47
+    }
+  ],
+  "maximum_from_2029": 47,
+  "certificates": [
+    {
+      "host": "nationalrail.co.uk",
+      "issuer": "C=US, O=Amazon, CN=Amazon RSA 2048 M04",
+      "not_before": "2026-09-26T00:00:00+00:00",
+      "not_after": "2027-04-11T23:59:59+00:00",
+      "issued_days": 198.0,
+      "remaining_days": 108.1,
+      "error": null
+    },
+    {
+      "host": "networkrail.co.uk",
+      "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+      "not_before": "2026-10-30T12:19:39+00:00",
+      "not_after": "2027-01-28T12:19:38+00:00",
+      "issued_days": 90.0,
+      "remaining_days": 34.6,
+      "error": null
+    },
+    {
+      "host": "tfl.gov.uk",
+      "issuer": "C=US, O=Google Trust Services, CN=WE1",
+      "not_before": "2026-11-29T15:10:15+00:00",
+      "not_after": "2027-02-27T16:07:05+00:00",
+      "issued_days": 90.0,
+      "remaining_days": 64.8,
+      "error": null
+    },
+    {
+      "host": "scotrail.co.uk",
+      "issuer": "C=US, O=DigiCert Inc, OU=www.digicert.com, CN=GeoTrust TLS RSA CA G1",
+      "not_before": "2026-09-01T00:00:00+00:00",
+      "not_after": "2027-03-18T23:59:59+00:00",
+      "issued_days": 199.0,
+      "remaining_days": 84.1,
+      "error": null
+    },
+    {
+      "host": "avantiwestcoast.co.uk",
+      "issuer": "C=US, O=Amazon, CN=Amazon RSA 2048 S19",
+      "not_before": "2026-12-07T16:00:03+00:00",
+      "not_after": "2027-06-23T17:00:03+00:00",
+      "issued_days": 198.0,
+      "remaining_days": 180.8,
+      "error": null
+    },
+    {
+      "host": "lner.co.uk",
+      "issuer": "C=US, O=Let's Encrypt, CN=YR1",
+      "not_before": "2026-11-26T05:07:31+00:00",
+      "not_after": "2027-02-24T05:07:30+00:00",
+      "issued_days": 90.0,
+      "remaining_days": 61.3,
+      "error": null
+    },
+    {
+      "host": "southeasternrailway.co.uk",
+      "issuer": "C=US, O=DigiCert Inc, CN=DigiCert Global G3 TLS ECC SHA384 2020 CA1",
+      "not_before": "2026-11-05T00:00:00+00:00",
+      "not_after": "2027-05-22T23:59:59+00:00",
+      "issued_days": 199.0,
+      "remaining_days": 149.1,
+      "error": null
+    },
+    {
+      "host": "thetrainline.com",
+      "issuer": "C=US, O=Amazon, CN=Amazon RSA 2048 S25",
+      "not_before": "2026-12-08T07:43:45+00:00",
+      "not_after": "2027-06-24T08:43:45+00:00",
+      "issued_days": 198.0,
+      "remaining_days": 181.5,
+      "error": null
+    },
+    {
+      "host": "gov.uk",
+      "issuer": "C=BE, O=GlobalSign nv-sa, CN=GlobalSign GCC R46 OV TLS CA 2025",
+      "not_before": "2026-12-21T17:56:02+00:00",
+      "not_after": "2027-07-08T17:56:02+00:00",
+      "issued_days": 199.0,
+      "remaining_days": 195.8,
+      "error": null
+    },
+    {
+      "host": "orr.gov.uk",
+      "issuer": "C=BE, O=GlobalSign nv-sa, CN=GlobalSign GCC R46 AlphaSSL CA 2025",
+      "not_before": "2026-10-23T09:02:31+00:00",
+      "not_after": "2027-05-10T09:02:31+00:00",
+      "issued_days": 199.0,
+      "remaining_days": 136.5,
+      "error": null
+    },
+    {
+      "host": "raib.gov.uk",
+      "issuer": "",
+      "not_before": "",
+      "not_after": "",
+      "issued_days": 0.0,
+      "remaining_days": 0.0,
+      "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'raib.gov.uk"
+    },
+    {
+      "host": "letsencrypt.org",
+      "issuer": "C=US, O=Let's Encrypt, CN=YE1",
+      "not_before": "2026-12-07T18:53:16+00:00",
+      "not_after": "2027-03-07T18:53:15+00:00",
+      "issued_days": 90.0,
+      "remaining_days": 72.9,
+      "error": null
+    },
+    {
+      "host": "digicert.com",
+      "issuer": "C=US, O=DigiCert, Inc., CN=DigiCert G5 TLS RSA4096 SHA384 2021 CA1",
+      "not_before": "2026-12-12T00:00:00+00:00",
+      "not_after": "2027-01-26T23:59:59+00:00",
+      "issued_days": 46.0,
+      "remaining_days": 33.1,
+      "error": null
+    },
+    {
+      "host": "sectigo.com",
+      "issuer": "C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA OV R36",
+      "not_before": "2026-11-11T00:00:00+00:00",
+      "not_after": "2027-02-09T23:59:59+00:00",
+      "issued_days": 91.0,
+      "remaining_days": 47.1,
+      "error": null
+    }
+  ]
+}

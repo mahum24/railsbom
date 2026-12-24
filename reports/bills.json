@@ -1,0 +1,140 @@
+{
+  "generated": "2026-12-24T21:51:21",
+  "bills": {
+    "keycloak-10.0.2": {
+      "what": "identity and access management server",
+      "ecosystem": "Maven",
+      "issued": "2020-08-02T21:21:17Z",
+      "components": 903,
+      "lookupable": 903,
+      "components_with_an_advisory": 185,
+      "share_with_an_advisory": 0.2049,
+      "advisories": 964,
+      "distinct_advisories": 518,
+      "advisories_per_flagged_component": 5.21,
+      "published_after_the_bill": 852,
+      "share_published_after_the_bill": 0.8838,
+      "worst_component": {
+        "component": "org.keycloak:keycloak-services 10.0.2",
+        "ecosystem": "Maven",
+        "advisories": 98
+      }
+    },
+    "dropwizard-1.3.15": {
+      "what": "Java service framework",
+      "ecosystem": "Maven",
+      "issued": "2020-08-02T21:27:04Z",
+      "components": 167,
+      "lookupable": 167,
+      "components_with_an_advisory": 28,
+      "share_with_an_advisory": 0.1677,
+      "advisories": 130,
+      "distinct_advisories": 128,
+      "advisories_per_flagged_component": 4.64,
+      "published_after_the_bill": 105,
+      "share_published_after_the_bill": 0.8077,
+      "worst_component": {
+        "component": "com.fasterxml.jackson.core:jackson-databind 2.9.10",
+        "ecosystem": "Maven",
+        "advisories": 50
+      }
+    },
+    "proton-bridge-1.8.0": {
+      "what": "desktop mail bridge",
+      "ecosystem": "Go",
+      "issued": "2021-05-16T17:10:53+02:00",
+      "components": 201,
+      "lookupable": 201,
+      "components_with_an_advisory": 17,
+      "share_with_an_advisory": 0.0846,
+      "advisories": 138,
+      "distinct_advisories": 138,
+      "advisories_per_flagged_component": 8.12,
+      "published_after_the_bill": 134,
+      "share_published_after_the_bill": 0.971,
+      "worst_component": {
+        "component": "golang.org/x/net v0.0.0-20210405180319-a5a99cb37ef4",
+        "ecosystem": "Go",
+        "advisories": 43
+      }
+    },
+    "laravel-7.12.0": {
+      "what": "PHP web framework",
+      "ecosystem": "Packagist",
+      "issued": null,
+      "components": 62,
+      "lookupable": 62,
+      "components_with_an_advisory": 13,
+      "share_with_an_advisory": 0.2097,
+      "advisories": 71,
+      "distinct_advisories": 71,
+      "advisories_per_flagged_component": 5.46,
+      "published_after_the_bill": null,
+      "share_published_after_the_bill": null,
+      "worst_component": {
+        "component": "laravel/framework v7.30.6",
+        "ecosystem": "Packagist",
+        "advisories": 29
+      }
+    },
+    "cern-lhc-vdm-editor": {
+      "what": "accelerator instrumentation editor",
+      "ecosystem": "npm",
+      "issued": "2020-08-03T01:28:52.765Z",
+      "components": 43,
+      "lookupable": 43,
+      "components_with_an_advisory": 7,
+      "share_with_an_advisory": 0.1628,
+      "advisories": 22,
+      "distinct_advisories": 21,
+      "advisories_per_flagged_component": 3.14,
+      "published_after_the_bill": 19,
+      "share_published_after_the_bill": 0.8636,
+      "worst_component": {
+        "component": "brace-expansion 1.1.11",
+        "ecosystem": "npm",
+        "advisories": 8
+      }
+    }
+  },
+  "totals": {
+    "components": 1376,
+    "lookupable": 1376,
+    "components_with_an_advisory": 246,
+    "distinct_advisories": 806,
+    "advisories_with_a_computed_score": 657,
+    "median_score": 7.2,
+    "bands": [
+      [
+        "high",
+        280
+      ],
+      [
+        "medium",
+        270
+      ],
+      [
+        "unscored",
+        149
+      ],
+      [
+        "critical",
+        65
+      ],
+      [
+        "low",
+        41
+      ],
+      [
+        "none",
+        1
+      ]
+    ],
+    "published_after_the_earliest_bill": 1173,
+    "share_published_after_the_earliest_bill": 0.8934
+  },
+  "cvss": {
+    "implementation": "CVSS v3.1 base score, computed from the vector",
+    "checked_against": "52 real NVD v3.1 scores, all reproduced exactly"
+  }
+}
